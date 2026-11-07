@@ -19,7 +19,7 @@ By default the agent answers in the most dramatic way possible. Change `INSTRUCT
 ## Setup
 
 ```bash
-git clone <repo-url> voice_agent
+git clone https://github.com/Taniyakaur/voice_agent voice_agent
 cd voice_agent
 uv venv --python 3.12 .venv
 uv pip install -r requirements.txt
